@@ -144,3 +144,5 @@ Before you submit your solution, you need to save your progress with git.
   * Click on + Create Submission. Connect your repository for this lab.
   * For additional information on submitting assignments in CodeGrade: [Getting Started in Canvas](https://help.codegrade.com/for-students/getting-started/getting-started-in-canvas)
 
+## Screenshot/home/user/Pictures/Screenshots/Screenshot From 2026-12-11 12-16-24.png
+
